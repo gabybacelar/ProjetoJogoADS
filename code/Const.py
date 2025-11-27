@@ -31,6 +31,14 @@ ENTITY_SPEED = {
     'Enemy1Shot': 5,
     'Enemy2': 1,
     'Enemy2Shot': 2,
+    'Level3Bg0': 0,
+    'Level3Bg1': 1,
+    'Level3Bg2': 2,
+    'Level3Bg3': 3,
+    'Level3Bg4': 4,
+    'Enemy3': 3,
+    'Enemy3Shot': 6,
+
 }
 
 ENTITY_HEALTH = {
@@ -54,6 +62,13 @@ ENTITY_HEALTH = {
     'Enemy1Shot': 1,
     'Enemy2': 60,
     'Enemy2Shot': 1,
+    'Level3Bg0': 999,
+    'Level3Bg1': 999,
+    'Level3Bg2': 999,
+    'Level3Bg3': 999,
+    'Level3Bg4': 999,
+    'Enemy3': 30,
+    'Enemy3Shot': 1,
 }
 
 ENTITY_DAMAGE = {
@@ -77,6 +92,14 @@ ENTITY_DAMAGE = {
     'Enemy1Shot': 20,
     'Enemy2': 1,
     'Enemy2Shot': 15,
+    'Level3Bg0': 0,
+    'Level3Bg1': 0,
+    'Level3Bg2': 0,
+    'Level3Bg3': 0,
+    'Level3Bg4': 0,
+    'Enemy3': 10,
+    'Enemy3Shot': 10,
+
 }
 
 ENTITY_SCORE = {
@@ -100,6 +123,14 @@ ENTITY_SCORE = {
     'Enemy1Shot': 0,
     'Enemy2': 125,
     'Enemy2Shot': 0,
+    'Level3Bg0': 0,
+    'Level3Bg1': 0,
+    'Level3Bg2': 0,
+    'Level3Bg3': 0,
+    'Level3Bg4': 0,
+    'Enemy3': 200,
+    'Enemy3Shot': 0,
+
 }
 
 ENTITY_SHOT_DELAY = {
@@ -154,3 +185,24 @@ SCORE_POS = {'Title': (WIN_WIDTH / 2, 50),
              8: (WIN_WIDTH / 2, 270),
              9: (WIN_WIDTH / 2, 290),
              }
+
+LEVEL3_BG_PREFIX = "./asset/Level3Bg"
+LEVEL3_BG_COUNT = 4
+LEVEL3_MUSIC = "./asset/Level3.mp3"
+
+# enemy 3 assets
+ENEMY3_IMAGE = "./asset/Enemy3.png"
+ENEMY3_SHOT_IMAGE = "./asset/Enemy3Shot.png"
+
+# atributos do Enemy3
+ENEMY3_SPEED_X = 3          #velocidade horizontal
+ENEMY3_SPEED_Y = 2          #velocidade vertical base
+ENEMY3_HEALTH = 30
+ENEMY3_DAMAGE = 10
+ENEMY3_SHOOT_INTERVAL = 120 #frames entre tiros
+ENEMY3_BULLET_VX = -6       #anda para a esquerda
+
+# duração do level 3
+LEVEL_BASE_DURATION_SECONDS = 20
+LEVEL3_DURATION_SECONDS = LEVEL_BASE_DURATION_SECONDS * 2
+
